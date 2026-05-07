@@ -6,7 +6,7 @@ Este proyecto es un generador de wordlists desarrollado en Python. El programa p
 
 ## Objetivo del proyecto
 
-El objetivo del proyecto es facilitar la generación de listas de contraseñas para pruebas de seguridad y aprendizaje relacionado con ciberseguridad.
+El objetivo del proyecto es facilitar la generación de listas de contraseñas para pruebas de seguridad y aprendizaje relacionado con ciberseguridad. Además puede ser útil para practicar automatización y comprender el funcionamiento del módulo random en python 
 
 ## Funcionamiento
 
